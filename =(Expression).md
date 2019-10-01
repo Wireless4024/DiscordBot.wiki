@@ -1,6 +1,15 @@
 `=(Expression)`  
-used to calculate big number which support range up to `2,000,000,000` bits  
-example:
+used to calculate big number which support range up to `2,000,000,000` bits and precision up to `1900` digits because discord limit message length to 2000   
+
+### Example:
+```
+=1+1+2**8+9+7<<4
+``` 
+is
+```
+4384
+```
+or
 ```
 =1+1+2**8+9+7<<4
 ``` 
@@ -9,7 +18,18 @@ is
 4384
 ```
 
-**functions and operators listed below**
+**Functions and Operators listed below**
+> Note :  
+> + Variable name and function name are ignore case
+> + Operator priority are same with <a href="https://en.wikipedia.org/wiki/Operators_in_C_and_C%2B%2B#Operator_precedence">C Operator Precedence</a>
+
+## Pre-defined value
+|name|value|
+|----|-----|
+|[pi](https://en.wikipedia.org/wiki/Pi)|3.1415..|
+|[e](https://en.wikipedia.org/wiki/E_%28mathematical_constant%29)|2.7182..|
+> Note :  
+> digit length is same as precision
 
 ## Basic Operator
 
