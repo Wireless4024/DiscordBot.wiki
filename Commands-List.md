@@ -36,7 +36,7 @@
 |repeat      |repeat a string|anyone|`repeat hi 2`|repeat hi 2 times|hihi
 |reverse     |reverse a string|anyone|`reverse hello`|reverse hello|olleh
 |sort        |sort given string|anyone|`sort cat ant bird`|sort given strings|ant<br>bird<br>cat
-|[unicode](commands/unicode)     |get unicode number from character|anyone|`unicode hi`|get unicode number from hi|[104, 105]
+|[unicode](./unicode)     |get unicode number from character|anyone|`unicode hi`|get unicode number from hi|[104, 105]
 
 ### Numeric
 |Command name|Description|Permission|Example|Meaning|Result|
