@@ -3,22 +3,22 @@
 ### Music
 |Command name|Description|Permission|Example|Meaning|Result|
 |:----------:|-----------|:--------:|-------|-------|------|
-|backward    |seek backward|anyone|`backward 10`|seek backward 10sec|now playing at ?? seconds
-|bassboost   |toggle bassboost|anyone|`bassboost`|toggle bassboost|bass boost : on
-|clear       |clear queues|anyone|`clear`|clear all item in queue|cleared playlist
-|forward     |seek forward|anyone|`forward 10`|seek forward 10sec|now playing at ?? seconds
-|j           |join voice channel with you|anyone|`j`|join voicechannel with you|connecting to 'test'
-|leave       |disconnect from current voice channel|anyone|`leave`|leave voicechannel|I'm leaving test
-|now         |get detail about playing track|anyone|`now`|show detail about playing track|now playing: a-ha - Take On Me..
-|p           |search and play given word (if input empty argument mean toggle pause/play)|anyone|`p take on me`|find take on me and play|now playing: a-ha - Take On Me
-|pause       |toggle pause/play|anyone|`pause`|toggle pause/play|player paused
-|previous    |play previous track|anyone|`previous`|play last track played|player doesn't have last played track (if don't have last track)
-|queue       |list all queue|anyone|`queue`|show all track in queue(10 item per page)|Song queues &#124; page 1<br>0 song in queue | duration 0 sec
-|remove      |remove track at position in queue|anyone|`remove 1`|remove first track in queue|removed ???
-|s           |skip playing track|anyone|`skip`|skip current track|now playing ???(next track) or player stopped
-|seek        |seek to play at position in second|anone|`seek 60`|seek to position 60th second|now playing at 1 minute
-|v           |change volume|anyone|`v 80`|change volume to 80%|volume is 80
-|ytsearch    |search via youtube|anyone|`ytsearch take on me`|search take on me in youtube|Found 22 tracks: a-ha - Take On Me...
+|[backward](Music-Command#backward)|seek backward|anyone|`backward 10`|seek backward 10sec|now playing at ?? seconds
+|[bassboost](Music-Command#backward)|toggle bassboost|anyone|`bassboost`|toggle bassboost|bass boost : on
+|[clear](Music-Command#clear)|clear queues|anyone|`clear`|clear all item in queue|cleared playlist
+|[forward](Music-Command#forward)|seek forward|anyone|`forward 10`|seek forward 10sec|now playing at ?? seconds
+|[j](Music-Command#j-join)|join voice channel with you|anyone|`j`|join voicechannel with you|connecting to 'test'
+|[leave](Music-Command#leave-leave)|disconnect from current voice channel|anyone|`leave`|leave voicechannel|I'm leaving test
+|[now](Music-Command#now)|get detail about playing track|anyone|`now`|show detail about playing track|now playing: a-ha - Take On Me..
+|[p](Music-Command#p-play)|search and play given word (if input empty argument mean toggle pause/play)|anyone|`p take on me`|find take on me and play|now playing: a-ha - Take On Me
+|[pause](Music-Command#pause)|toggle pause/play|anyone|`pause`|toggle pause/play|player paused
+|[previous](Music-Command#previous)|play previous track|anyone|`previous`|play last track played|player doesn't have last played track (if don't have last track)
+|[queue](Music-Command#queue)|list all queue|anyone|`queue`|show all track in queue(10 item per page)|Song queues &#124; page 1<br>0 song in queue | duration 0 sec
+|[remove](Music-Command#remove)|remove track at position in queue|anyone|`remove 1`|remove first track in queue|removed ???
+|[s](Music-Command#s-skip)|skip playing track|anyone|`skip`|skip current track|now playing ???(next track) or player stopped
+|[seek](Music-Command#seek)|seek to play at position in second|anone|`seek 60`|seek to position 60th second|now playing at 1 minute
+|[v](Music-Command#v-volume)|change volume|anyone|`v 80`|change volume to 80%|volume is 80
+|ytsearch|search via youtube|anyone|`ytsearch take on me`|search take on me in youtube|Found 22 tracks: a-ha - Take On Me...
 
 ### String
 |Command name|Description|Permission|Example|Meaning|Result|
