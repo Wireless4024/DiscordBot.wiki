@@ -52,6 +52,11 @@
 |post        |send post request|anyone|`post url/to/your/restful param=value&param2=value2`|send post request and receive response|`reply from your restful`
 |request     |send http request|anyone|`request post url/to/your/restful param=value&param2=value2`|send post request|`reply from your restful`
 
+### Database
+|Command name|Description|Permission|Example|Meaning|Result|
+|:----------:|-----------|:--------:|-------|-------|------|
+|sqlite      |execute sql script|anyone|`sqlite enter`|convert bot into sql console|<code>now you can type SQL into chat to execute SQL!</code>|
+
 ### Uncategorized
 |Command name|Description|Permission|Example|Meaning|Result|
 |:----------:|-----------|:--------:|-------|-------|------|
